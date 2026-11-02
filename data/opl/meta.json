@@ -1,12 +1,12 @@
 {
  "source": "OpenPowerlifting (https://www.openpowerlifting.org)",
- "export": "openpowerlifting-2026-10-10-408a4d50.csv",
- "latestMeet": "2026-10-04",
- "built": "2026-10-10",
+ "export": "openpowerlifting-2026-10-31-4a1c65a7.csv",
+ "latestMeet": "2026-10-25",
+ "built": "2026-11-02",
  "filters": "Raw, drug tested, full power (SBD), valid totals",
- "results": 949718,
- "lifters": 352272,
- "rows": 726293,
+ "results": 956572,
+ "lifters": 354094,
+ "rows": 731255,
  "countries": [
   "Afghanistan",
   "Algeria",
